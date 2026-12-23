@@ -1,0 +1,38 @@
+2026-12-23 23:10:23,422|WARNING|dòng bẩn
+2026-12-23 23:10:23,422|INFO|dong sạch: {'ngay': '26/11/2026', 'khoan': 'ăn sáng', 'so_tien': '30000'}
+2026-12-23 23:10:23,422|WARNING|dòng bẩn
+2026-12-23 23:10:23,422|INFO|dong sạch: {'ngay': '25/11/2026', 'khoan': 'kham benh', 'so_tien': '1000000'}
+2026-12-23 23:10:23,422|INFO|dong sạch: {'ngay': '25/11/2026', 'khoan': 'ăn', 'so_tien': '100000'}
+2026-12-23 23:10:23,422|WARNING|dòng bẩn
+2026-12-23 23:10:23,424|WARNING|dòng bẩn
+2026-12-23 23:10:23,424|INFO|dong sạch: {'ngay': '27/11/2026', 'khoan': 'gửi xe', 'so_tien': '5000'}
+2026-12-23 23:10:23,424|WARNING|dòng bẩn
+2026-12-23 23:10:23,424|INFO|dong sạch: {'ngay': '28/11/2026', 'khoan': 'ăn sáng, uống cà phê', 'so_tien': '50000'}
+2026-12-23 23:10:23,424|WARNING|dòng bẩn
+2026-12-23 23:10:23,424|WARNING|dòng trùng lặp
+2026-12-23 23:10:23,424|WARNING|dòng bẩn
+2026-12-23 23:10:23,424|WARNING|dòng bẩn
+2026-12-23 23:10:23,424|WARNING|dòng trùng lặp
+2026-12-23 23:10:23,424|WARNING|dòng bẩn
+2026-12-23 23:10:23,424|WARNING|dòng bẩn
+2026-12-23 23:10:23,424|INFO|dong sạch: {'ngay': '1000', 'khoan': '2000', 'so_tien': '3000 '}
+2026-12-23 23:10:23,424|WARNING|dòng bẩn
+2026-12-23 23:10:23,424|INFO|dong sạch: {'ngay': 'ăn sáng', 'khoan': '27/11/2026', 'so_tien': '40000 '}
+2026-12-23 23:10:23,424|WARNING|dòng trùng lặp
+2026-12-23 23:10:23,424|WARNING|dòng trùng lặp
+2026-12-23 23:10:23,424|WARNING|dòng trùng lặp
+2026-12-23 23:10:23,424|WARNING|dòng trùng lặp
+2026-12-23 23:10:23,424|INFO|tổng số dòng sạch: 7
+2026-12-23 23:10:23,424|INFO|tổng số dòng bẩn: 11
+2026-12-23 23:10:23,424|INFO|tổng số dòng trung: 6
+2026-12-23 23:10:23,424|INFO|đã kết nối đến DB
+2026-12-23 23:10:23,424|INFO|đã tạo xong bảng chi_tieu
+2026-12-23 23:10:23,430|INFO|đã ghi các dòng sạch chuẩn vào bảng dữ liệu
+2026-12-23 23:10:23,430|INFO| kết quả: [('2000', 3000), ('27/11/2026', 40000), ('gửi xe', 5000), ('kham benh', 1000000), ('ăn', 100000), ('ăn sáng', 30000), ('ăn sáng, uống cà phê', 50000)]
+2026-12-23 23:10:23,430|INFO|đã đóng database
+2026-12-23 23:10:56,441|ERROR|lần lỗi thứ 1: [Errno 2] No such file or directory: 'khong_ton_tai.csv' chờ chạy tiếp trong 1s
+2026-12-23 23:10:57,443|INFO|đã đóng database
+2026-12-23 23:10:57,458|ERROR|lần lỗi thứ 2: [Errno 2] No such file or directory: 'khong_ton_tai.csv' chờ chạy tiếp trong 1s
+2026-12-23 23:10:58,461|INFO|đã đóng database
+2026-12-23 23:10:58,475|CRITICAL|kiểm tra lại: [Errno 2] No such file or directory: 'khong_ton_tai.csv'
+2026-12-23 23:10:58,478|INFO|đã đóng database
